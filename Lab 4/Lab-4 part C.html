@@ -1,0 +1,89 @@
+<html>
+    <head>
+        <title>
+            HTML
+        </title>
+    </head>
+    <body>
+    <h1 align="center">Create Account</h1>
+    <br>
+    <form align="center">
+        <table align="center">
+            <tr>
+                <td><label for="fn">First Name*</label></td>
+                <td><label for="ln">Last Name</label></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder="enter your first name" id="fn" required></td>
+                <td><input type="text" placeholder="enter your last name" id="ln"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email*</label></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="text" size="60px" placeholder="Enter email" id="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="pw">Password*</label></td>
+                <td><label for="cp">Confirm Password*</label></td>
+            </tr>
+            <tr>
+                <td><input type="text" placeholder="enter your password" id="pw" required pattern=".{8,}" title="Eight or more characters"></td>
+                <td><input type="text" placeholder="enter your password again" id="cp" required></td>
+            </tr>
+            <tr>
+                <td>
+            <lable>Gender</lable></td>
+            <td><lable>Hobbies</lable></td>
+            </tr>
+            <tr>
+            <td><input type="radio" name="gender" id="male"><label for="male">Male</label>
+            <input type="radio" name="gender" id="female"><label for="female">Female</label>
+            </td>
+            <td>
+                <input type="checkbox" id="M"><label for="m">Music</label>
+                <input type="checkbox" id="s"><label for="s">Sports</label>
+                <input type="checkbox" id="t"><label for="t">Travel</label>
+                <input type="checkbox" id="Mo"><label for="Mo">Movies</label>
+                </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label>Source Of Income</label></td>
+                        <td><label>Income</label></td>
+                </tr>
+                    <td>
+                    <select>
+                        <option disabled selected>Select SOF</option>
+                        <option>Business</option>
+                        <option>Job</option>
+                        <option>Govt. Job</option>
+                    </select>
+                    </td>
+                    <td><input type="range">20K</td>
+                </tr>
+                <tr>
+                    <td><label>Upload Profile Picture</label></td>
+                    <td><label>Age</label></td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="file">
+                        <td><input type="text" placeholder="enter your age" id="a" required></td>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                <label>Bio</label></td>
+                </tr>
+                <tr>
+                <td colspan="2"><textarea rows="6" cols="60"></textarea>
+                </td>
+                </tr>
+                <tr align="right">
+                    <td colspan="2">
+                        <input valign="right" type="submit" value="Create">
+                    </td>
+                </tr>
+        </table>
+    </form>

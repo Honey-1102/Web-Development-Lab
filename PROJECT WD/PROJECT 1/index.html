@@ -1,0 +1,264 @@
+  <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  PROJECT-1 HOME</title>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        body {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        header{
+            background: url("./india_resized\ \(1\).jpg") no-repeat center;
+            background-size: cover;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+            height: 150px;
+            color:black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0.6;
+            font-size: xx-large;
+            font-family: fantasy;
+            font-weight: 400;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        nav{
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(2px);
+            position: sticky;
+            top: 0;
+            z-index: 1000; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background-color: #b7efc5;
+            animation: slideIn 1s ease-in-out;
+        }
+        nav ul{
+            list-style: none;
+            padding: 16px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+            font-size: larger;
+        }
+        nav ul li a{
+            color: navy;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.5s ease;
+        }
+        nav ul li a:hover{
+            background: rgba(84, 62, 206, 0.2);
+            color: #a11d33;
+            transform: scale(1.1);
+        }
+        .about, .famous, .indian, .cuisine{
+            padding: 20px;
+            text-align: center;
+            max-width: 1200px;
+            margin: 2rem auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+            animation: zoomIn 2s ease-in-out;
+            transition: transform 0.5s ease;
+        }
+        .about:hover, .famous:hover, .indian:hover, .cuisine:hover{
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .about img, .famous img, .indian img, .cuisine img{
+            width: 50%;
+            max-width: 300px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 3px solid gold;
+            transition: transform 0.5s ease;
+        }   
+        .about img:hover, .famous img:hover, .indian img:hover, .cuisine img:hover{
+            transform: scale(1.1);
+        }
+        .about h2, .famous h2, .indian h2, .cuisine h2 {
+            animation: bounce 1.5s infinite;
+            transition: color 0.5s;
+        }
+        .about h2:hover, .famous h2:hover, .indian h2:hover, .cuisine h2:hover {
+            color: darkred;
+        }
+        footer{
+            background-color: navy;
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            animation: fadeIn 3s ease-in-out;
+            transition: background-color 0.5s, transform 0.3s;
+        }
+        footer:hover{
+            background-color: darkblue;
+            transform: scale(1.02);
+        }
+        footer a{
+            color: gold;
+            text-decoration: none;
+            margin: 0 5px;
+            transition: color 0.5s;
+        }
+        footer a:hover{
+            color: lightgoldenrodyellow;
+        }
+        .background{
+            background-color:#006466;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @media (max-width: 477px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px 0;
+            }
+            header {
+                padding: 20px;
+            }
+        }
+    </style>
+ </head>
+    <body>
+    <header>
+            <h1>Welcome to Incredible India</h1>
+            <p>Discover the diversity,beauty and rich heritage of India</p></div>
+    </header>
+        <nav>
+        <ul type="dot">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="culture.html">Culture</a></li>
+            <li><a href="landmark.html">Landmark</a></li>
+            <li><a href="cuisine.html">Cuisine</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        </nav>
+        <div class="background">
+        <div class="about">
+        <h2>About India</h2>
+        
+
+        <div style="text-align: center;"><p>India is a land of incredible diversity. From the snow-capped peaks of <i>Himlayas</i> to the serene backwaters of <b>Kerela</b>, every corner of India tells a unique story. India is the <b>second most<br>
+        populous country</b> in the world and boasts a history spanning thousands of years. Its rich traditions have left an indelible mark on the world.</p>
+
+        <img src="https://github.com/dp7477/WebDesignProject/blob/main/india_map.jpg?raw=true" width="400" >
+        <br>
+        <figcaption>India: A land of cultural and geographical diversity</figcaption></div>
+        
+        <div style="text-align: center;">
+        <p>"Unity in diversity is not just a slogan in India but a awy of life"</p>
+        <p>Highlights of India include:</p>
+
+        <ul type="none" class="ul-list">
+            <li><strong>Architecture:</strong> Majestic moments like Taj Mahal and Red Fort.</li>
+            <li><strong>Cuisine:</strong> Diverse flavours from spicy curries to sweet dessrets.</li>
+            <li><strong>Culture:</strong> Vibrant festivals, classical dances and colourful attires.</li>
+        </ul>
+        </div>
+        </div>
+
+        <div class="famous">
+        <h2>Famous Landmarks</h2>
+                <p>India is home to 29 UNESCO World Heritage Sites,making it a paradise for history and architecture enthusiasts.</p>
+            <br>
+            
+        1.
+             <img src="https://github.com/dp7477/WebDesignProject/blob/main/tajmahal.jpg?raw=true" width="300" height="300"><br>
+           
+        <figcaption>The Taj Mahal, a symbol of eternal love.</figcaption>
+        <br>
+
+        2.
+           <img src="https://github.com/dp7477/WebDesignProject/blob/main/qutubminar.jpg?raw=true" width="300" height="300"><br>
+        
+        <figcaption>The Qutub Minar, an architecture marvel in Delhi.</figcaption>
+        <br>
+
+        <p><i>Don't miss exploring the intricate carvings, towering minarates and breathtaking landscapes!</i></p>
+    </div>
+    
+        <div class="indian">
+        <h2>Indian Culture</h2>
+
+        <p>India's <strong>cultural heritage</strong> is a blend of various traditions,languages and religions. Each region has it's own unique identity and traditions that are celebrated through festivals and daily life. Here are some <br> highlights:</p>
+        
+        <ul type="none">
+            <li><i>Classical Dances: </i> Bharatnatyam, Kathak and Odissi.</li>
+            <li><i>Music: </i> Traditional instruments like sitar, tabla and veena.</li>
+            <li><i>Festivals: </i> Diwali, Holi, EId and Christmas bring people together in celebration.</li>
+        </ul>
+
+        <img src="https://github.com/dp7477/WebDesignProject/blob/main/dance.jpg?raw=true">
+        <br>
+        A glimpse of Indian Classical Dance
+    </div>
+
+        <div class="cuisine">
+        <h2>Delicious Indian Cuisine</h2>
+
+        <p>Indian food is as diverse as its culture. From the fiery curries of south to the hearty bread of north, there's something for everyone. Popular dishes include: </p>
+    
+        <ul type="none">
+            <li><b>North Indian: </b>Butter chicken, naan and paneer tikka.</li>
+            <li><b>South Indian: </b>Dosa, idli and sambhar.</li>
+            <li><b>Street Food: </b>Pani puri, chat and vadapav.</li>
+        </ul>
+
+        <img src="https://github.com/dp7477/WebDesignProject/blob/main/biryani.jpg?raw=true">
+        <br>
+        Delicious Hyderabadi Biryani
+        <br>
+        <br>
+
+        <img src="https://github.com/dp7477/WebDesignProject/blob/main/street_food.jpg?raw=true">
+        <br>
+        Colourful and flovourful Indian street food
+        </div>
+    </div>
+        <footer>
+        <p><i>Contact us at  
+            <a href="https://www.bing.com/ck/a?!&&p=bc096f04c4bae28716eb128208a3a8a00b5a81cd56733c21a929e1c7fe2b70feJmltdHM9MTczNzA3MjAwMA&ptn=3&ver=2&hsh=4&fclid=2ed15a17-12cd-6a25-2bd3-4f0a13cb6b3a&psq=info%40incredibleindia&u=a1aHR0cHM6Ly9pbmNyZWRpYmxlLWluZGlhLm9yZy9jb250YWN0LXVzLmh0bWw&ntb=1">info@incredibleindia</i></a></p>
+            
+        <p>© 2025 Incredible India Project. All rights reserved</p>
+
+        <p>Follow us on <a href="https://www.bing.com/ck/a?!&&p=aa20001396e751350cbaecf39a7c05022655a24dc3a6bef2afe5d6d2a79fe03aJmltdHM9MTczNzA3MjAwMA&ptn=3&ver=2&hsh=4&fclid=2ed15a17-12cd-6a25-2bd3-4f0a13cb6b3a&psq=facebook&u=a1aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLw&ntb=1">Facebook</a> | 
+        <a href="https://www.bing.com/ck/a?!&&p=52b81b2ba1d4669cdce447c02238b421d0d9574721052afbcc3c4eaf035a91dcJmltdHM9MTczNzA3MjAwMA&ptn=3&ver=2&hsh=4&fclid=2ed15a17-12cd-6a25-2bd3-4f0a13cb6b3a&psq=twitter&u=a1aHR0cHM6Ly90d2l0dGVyLmNvbS8_bGFuZz1lbi1pbg&ntb=1">Twitter</a></p>
+        
+        </footer>
+        </body>
+    </html>
+
+
+
+
+  

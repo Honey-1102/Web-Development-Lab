@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT-1 LANDMARKS</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        .hero-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./landmarks_resized.jpg") center/cover no-repeat;
+            min-height: 30vh;
+        }
+        .content-card {
+            transition: all 0.3s ease;
+            border-top: 5px solid #ffc107;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background: #0d6efd;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .img-thumbnail-custom {
+            border: 3px solid #ffc107;
+            transition: all 0.3s;
+        }
+        .img-thumbnail-custom:hover {
+            transform: scale(1.05);
+        }
+        /* body {
+            background-color: #ffe5ec;
+        } */
+        .navbar-custom {
+            background-color: #ffb3c1;
+        }
+        .state-table {
+            width: 100%;
+        }
+        .state-table th {
+            background-color: #3498db;
+            color: white;
+        }
+        .state-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .state-table tr:hover {
+            background-color: #ffe6a7;
+        }
+        .state-table tr:last-child {
+            background-color: #a4c3b2;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="hero-header d-flex align-items-center text-white mb-5">
+        <div class="container text-center py-5">
+            <h1 class="display-3 fw-bold mb-3">Famous Landmarks in India</h1>
+            <p class="lead fs-3">Explore the iconic landmarks that define the heritage and history of India</p>
+        </div>
+    </header>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top mb-5 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Incredible India</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./indexBootstrap.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./cultureBootstrap.html">Culture</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./landmarkBootstrap.html">Landmark</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./cuisineBootstrap.html">Cuisine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contactusBootstrap.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <main class="container mb-5">
+        
+        <div class="card content-card mb-5 border-0 shadow-sm">
+            <div class="card-body p-4">
+                <h2 class="text-center mb-4 section-title">Iconic Monuments</h2>
+                <p class="lead">India is home to some of the most awe-inspiring monuments in the world. These monuments reflect its rich cultural heritage and historical significance.</p>
+                
+                <div class="row mt-4 g-4">
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h4><i class="fas fa-landmark me-2"></i>Taj Mahal</h4>
+                                <p class="text-muted">Located in Agra, this symbol of eternal love is one of the Seven Wonders of the World.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h4><i class="fas fa-fort-awesome me-2"></i>Red Fort</h4>
+                                <p class="text-muted">A UNESCO World Heritage Site in Delhi, showcasing Mughal architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h4><i class="fas fa-wind me-2"></i>Hawa Mahal</h4>
+                                <p class="text-muted">Known as the "Palace of Winds," this Jaipur marvel is famous for its intricate latticework.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h4><i class="fas fa-mosque me-2"></i>Charminar</h4>
+                                <p class="text-muted">An iconic Mosque in Hyderabad and a masterpiece of Indo-Islamic architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <img src="https://github.com/dp7477/WebDesignProject/blob/main/redfort.jpg?raw=true" class="img-fluid img-thumbnail-custom rounded" alt="Red Fort">
+                    <p class="text-muted mt-2">The majestic Red Fort in Delhi</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="card content-card mb-5 border-0 shadow-sm">
+            <div class="card-body p-4">
+                <h2 class="text-center mb-4 section-title">Indian States and Capitals</h2>
+                <p class="lead">India is a union of states, each with its unique cultural and geographical identity.</p>
+                
+                <div class="table-responsive mt-4">
+                    <table class="table state-table table-bordered">
+                        <caption class="text-center fw-bold">List of Indian States</caption>
+                        <thead>
+                            <tr>
+                                <th rowspan="2">State</th>
+                                <th rowspan="2">Capital</th>
+                                <th colspan="2">Area (in km²)</th>
+                                <th rowspan="2">Official Language</th>
+                            </tr>
+                            <tr>
+                                <th>Urban</th>
+                                <th>Rural</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Gujarat</td>
+                                <td>Gandhinagar</td>
+                                <td>1,764</td>
+                                <td>185,933</td>
+                                <td>Gujarati</td>
+                            </tr>
+                            <tr>
+                                <td>Maharashtra</td>
+                                <td>Mumbai</td>
+                                <td>307,713</td>
+                                <td>70,940</td>
+                                <td>Marathi</td>
+                            </tr>
+                            <tr>
+                                <td>Rajasthan</td>
+                                <td>Jaipur</td>
+                                <td>342,239</td>
+                                <td>NA</td>
+                                <td>Hindi</td>
+                            </tr>
+                            <tr>
+                                <td colspan="5">Note: Data is indicative and may not represent official values.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="card content-card mb-5 border-0 shadow-sm">
+            <div class="card-body p-4">
+                <div class="accordion" id="funFactAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFunFact">
+                                <h2 class="section-title mb-0">Fun Fact</h2>
+                            </button>
+                        </h2>
+                        <div id="collapseFunFact" class="accordion-collapse collapse" data-bs-parent="#funFactAccordion">
+                            <div class="accordion-body">
+                                <p class="lead">Did you know? India has the largest postal network in the world, with over 1,50,000 post offices, including one located on a floating structure in Dal Lake, Srinagar.</p>
+                                <div class="text-center mt-4">
+                                    <img src="https://github.com/dp7477/WebDesignProject/blob/main/dal_lake.jpg?raw=true" class="img-fluid img-thumbnail-custom rounded" alt="Dal Lake">
+                                    <p class="text-muted mt-2">The floating Post Office in Dal Lake, Srinagar</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <a href="index.html" class="btn btn-outline-light me-2">← Back to Home</a>
+                    <p class="mb-1 mt-2"><i class="fas fa-envelope me-2"></i>Contact us at  
+                        <a href="https://incredible-india.org/contact-us.html" class="text-warning">info@incredibleindia</a>
+                    </p>
+                    <p class="mb-0">© 2025 Incredible India Project. All rights reserved</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Follow us on 
+                        <a href="https://facebook.com" class="text-warning mx-2"><i class="fab fa-facebook-f me-1"></i>Facebook</a> | 
+                        <a href="https://twitter.com" class="text-warning mx-2"><i class="fab fa-twitter me-1"></i>Twitter</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
